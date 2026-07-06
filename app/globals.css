@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-neutral-950 text-neutral-100 antialiased;
+  background-image: radial-gradient(circle at top left, rgba(249,115,22,0.16), transparent 30%), linear-gradient(135deg, #0a0a0a 0%, #111111 100%);
+}
+
+* {
+  @apply box-border;
+}
